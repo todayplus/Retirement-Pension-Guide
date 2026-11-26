@@ -1,0 +1,23 @@
+{
+  "name": "연금통장 — 퇴직연금 5분 점검",
+  "short_name": "연금통장",
+  "description": "금융감독원 2026 퇴직연금 가이드북을 계산기로 옮긴 도구. 18문항 자가진단, 노후자금 역산, 세액공제, 수령한도, 리밸런싱.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "lang": "ko",
+  "dir": "ltr",
+  "background_color": "#E8EBE4",
+  "theme_color": "#0E3A32",
+  "categories": ["finance", "productivity", "education"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "3분 점검", "short_name": "점검", "url": "./#check", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "계산기", "short_name": "계산기", "url": "./#calc", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] }
+  ]
+}

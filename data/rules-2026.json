@@ -1,0 +1,38 @@
+{
+  "version": "2026.11",
+  "effectiveFrom": "2026-11-03",
+  "source": "금융감독원 2026 퇴직연금 가이드북",
+  "note": "이 파일의 값만 바꾸면 계산기 전체에 반영됩니다. 제도 개정 시 rules-2027.json을 새로 만들어 파일명을 교체하세요.",
+  "taxCredit": {
+    "limit": 900,
+    "pensionSavingLimit": 600,
+    "annualContributionLimit": 1800,
+    "salaryThreshold": 5500,
+    "rateLow": 0.165,
+    "rateHigh": 0.132,
+    "isaTransferRate": 0.10,
+    "isaTransferMax": 300
+  },
+  "withdrawal": {
+    "divisorBase": 11,
+    "multiplier": 1.2,
+    "noLimitFromYear": 11,
+    "ageRates": { "under70": 5.5, "age70": 4.4, "age80": 3.3, "lifetime": 3.3 },
+    "otherIncomeTax": 16.5,
+    "annualThreshold": 1500
+  },
+  "limits": {
+    "riskAsset": 0.70,
+    "defaultOptionRiskAsset": 1.00,
+    "pensionStartAge": 55,
+    "pensionStartYears": 5
+  },
+  "stats": {
+    "totalFund": "558",
+    "protectedRatio": "75.4",
+    "return2025": "6.47",
+    "equityReturn2025": "16.80",
+    "protectedReturn2025": "3.09",
+    "under4Percent": "60.8"
+  }
+}
